@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="Suite">
+
+	<listeners>
+		<listener class-name="ParallelExecute1.ListenClass"/>
+	</listeners>
+<!-- 1.This is at Test level
+     2. Here count=no of test methods to execute(We can change count as 3,2,1...based inside class of 3 test methods only) 
+     3. parallel= Execute 3 test methods at a time 
+     
+  -->
+	<test thread-count="3" parallel="methods" name="Test"> 
+		<classes>
+			<class name="ParallelExecute1.RedClass"/>
+		</classes>
+	</test> <!-- Test -->
+</suite> <!-- Suite -->
